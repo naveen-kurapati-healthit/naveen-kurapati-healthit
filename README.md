@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Naveen Kurapati 👋
 
-<!--
-**naveen-kurapati-healthit/naveen-kurapati-healthit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**MS Information Technology Management – Health Care Management @ Cumberland University | Healthcare IT, CSV, QA & Data**
 
-Here are some ideas to get you started:
+Based in Lawrence, Kansas, I'm focused on Healthcare IT, computer system validation (CSV), quality assurance, and data.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+
+- Healthcare IT & Health Care Management
+- Computer System Validation (CSV)
+- Quality Assurance (QA)
+- Excel
+- SQL
+- Python
+- Power BI
+- Data analysis & reporting
+
+## Target roles
+
+- Healthcare IT Analyst
+- CSV / Validation Analyst
+- QA Analyst
+- Data Analyst
+
+## Currently building
+
+Healthcare IT, CSV, QA, and data projects — applying Excel, SQL, Python, and Power BI to healthcare-focused problems.
+
+## Connect
+
+- LinkedIn: https://www.linkedin.com/in/naveen-kurapati-healthit/
