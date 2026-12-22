@@ -15,6 +15,8 @@ Based in Lawrence, Kansas, I'm focused on Healthcare IT, computer system validat
 - Power BI
 - Data analysis & reporting
 
+Graduate coursework: Data Mining and Data Visualization, Project Management, Operations Analytics, Corporate Finance, Financial Modeling. GPA 3.900.
+
 ## Target roles
 
 - Healthcare IT Analyst
